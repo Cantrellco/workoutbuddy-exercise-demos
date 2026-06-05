@@ -1,0 +1,966 @@
+{
+  "ex_bench_press": [
+    "ex_bench_press_0.webp",
+    "ex_bench_press_1.webp"
+  ],
+  "ex_incline_bench": [
+    "ex_incline_bench_0.webp",
+    "ex_incline_bench_1.webp"
+  ],
+  "ex_decline_bench": [
+    "ex_decline_bench_0.webp",
+    "ex_decline_bench_1.webp"
+  ],
+  "ex_wide_grip_bench": [
+    "ex_wide_grip_bench_0.webp",
+    "ex_wide_grip_bench_1.webp"
+  ],
+  "ex_reverse_grip_bench": [
+    "ex_reverse_grip_bench_0.webp",
+    "ex_reverse_grip_bench_1.webp"
+  ],
+  "ex_floor_press": [
+    "ex_floor_press_0.webp",
+    "ex_floor_press_1.webp"
+  ],
+  "ex_spoto_press": [
+    "ex_spoto_press_0.webp",
+    "ex_spoto_press_1.webp"
+  ],
+  "ex_db_bench_press": [
+    "ex_db_bench_press_0.webp",
+    "ex_db_bench_press_1.webp"
+  ],
+  "ex_db_incline_press": [
+    "ex_db_incline_press_0.webp",
+    "ex_db_incline_press_1.webp"
+  ],
+  "ex_decline_db_press": [
+    "ex_decline_db_press_0.webp",
+    "ex_decline_db_press_1.webp"
+  ],
+  "ex_db_floor_press": [
+    "ex_db_floor_press_0.webp",
+    "ex_db_floor_press_1.webp"
+  ],
+  "ex_db_fly": [
+    "ex_db_fly_0.webp",
+    "ex_db_fly_1.webp"
+  ],
+  "ex_machine_chest_press": [
+    "ex_machine_chest_press_0.webp",
+    "ex_machine_chest_press_1.webp"
+  ],
+  "ex_incline_machine_press": [
+    "ex_incline_machine_press_0.webp",
+    "ex_incline_machine_press_1.webp"
+  ],
+  "ex_decline_machine_press": [
+    "ex_decline_machine_press_0.webp",
+    "ex_decline_machine_press_1.webp"
+  ],
+  "ex_iso_lateral_chest_press": [
+    "ex_iso_lateral_chest_press_0.webp",
+    "ex_iso_lateral_chest_press_1.webp"
+  ],
+  "ex_pec_deck": [
+    "ex_pec_deck_0.webp",
+    "ex_pec_deck_1.webp"
+  ],
+  "ex_smith_bench": [
+    "ex_smith_bench_0.webp",
+    "ex_smith_bench_1.webp"
+  ],
+  "ex_smith_incline_bench": [
+    "ex_smith_incline_bench_0.webp",
+    "ex_smith_incline_bench_1.webp"
+  ],
+  "ex_smith_decline_bench": [
+    "ex_smith_decline_bench_0.webp",
+    "ex_smith_decline_bench_1.webp"
+  ],
+  "ex_cable_chest_press": [
+    "ex_cable_chest_press_0.webp",
+    "ex_cable_chest_press_1.webp"
+  ],
+  "ex_single_arm_cable_press": [
+    "ex_single_arm_cable_press_0.webp",
+    "ex_single_arm_cable_press_1.webp"
+  ],
+  "ex_cable_fly": [
+    "ex_cable_fly_0.webp",
+    "ex_cable_fly_1.webp"
+  ],
+  "ex_low_cable_fly": [
+    "ex_low_cable_fly_0.webp",
+    "ex_low_cable_fly_1.webp"
+  ],
+  "ex_incline_cable_fly": [
+    "ex_incline_cable_fly_0.webp",
+    "ex_incline_cable_fly_1.webp"
+  ],
+  "ex_cable_crossover": [
+    "ex_cable_crossover_0.webp",
+    "ex_cable_crossover_1.webp"
+  ],
+  "ex_pushup": [
+    "ex_pushup_0.webp",
+    "ex_pushup_1.webp"
+  ],
+  "ex_weighted_pushup": [
+    "ex_weighted_pushup_0.webp",
+    "ex_weighted_pushup_1.webp"
+  ],
+  "ex_incline_pushup": [
+    "ex_incline_pushup_0.webp",
+    "ex_incline_pushup_1.webp"
+  ],
+  "ex_decline_pushup": [
+    "ex_decline_pushup_0.webp",
+    "ex_decline_pushup_1.webp"
+  ],
+  "ex_deficit_pushup": [
+    "ex_deficit_pushup_0.webp",
+    "ex_deficit_pushup_1.webp"
+  ],
+  "ex_chest_dip": [
+    "ex_chest_dip_0.webp",
+    "ex_chest_dip_1.webp"
+  ],
+  "ex_weighted_dip": [
+    "ex_weighted_dip_0.webp",
+    "ex_weighted_dip_1.webp"
+  ],
+  "ex_landmine_chest_press": [
+    "ex_landmine_chest_press_0.webp",
+    "ex_landmine_chest_press_1.webp"
+  ],
+  "ex_pullup": [
+    "ex_pullup_0.webp",
+    "ex_pullup_1.webp"
+  ],
+  "ex_chinup": [
+    "ex_chinup_0.webp",
+    "ex_chinup_1.webp"
+  ],
+  "ex_neutral_grip_pullup": [
+    "ex_neutral_grip_pullup_0.webp",
+    "ex_neutral_grip_pullup_1.webp"
+  ],
+  "ex_wide_grip_pullup": [
+    "ex_wide_grip_pullup_0.webp",
+    "ex_wide_grip_pullup_1.webp"
+  ],
+  "ex_weighted_pullup": [
+    "ex_weighted_pullup_0.webp",
+    "ex_weighted_pullup_1.webp"
+  ],
+  "ex_assisted_pullup": [
+    "ex_assisted_pullup_0.webp",
+    "ex_assisted_pullup_1.webp"
+  ],
+  "ex_inverted_row": [
+    "ex_inverted_row_0.webp",
+    "ex_inverted_row_1.webp"
+  ],
+  "ex_lat_pulldown": [
+    "ex_lat_pulldown_0.webp",
+    "ex_lat_pulldown_1.webp"
+  ],
+  "ex_wide_grip_lat_pulldown": [
+    "ex_wide_grip_lat_pulldown_0.webp",
+    "ex_wide_grip_lat_pulldown_1.webp"
+  ],
+  "ex_close_grip_lat_pulldown": [
+    "ex_close_grip_lat_pulldown_0.webp",
+    "ex_close_grip_lat_pulldown_1.webp"
+  ],
+  "ex_reverse_grip_lat_pulldown": [
+    "ex_reverse_grip_lat_pulldown_0.webp",
+    "ex_reverse_grip_lat_pulldown_1.webp"
+  ],
+  "ex_single_arm_lat_pulldown": [
+    "ex_single_arm_lat_pulldown_0.webp",
+    "ex_single_arm_lat_pulldown_1.webp"
+  ],
+  "ex_kneeling_lat_pulldown": [
+    "ex_kneeling_lat_pulldown_0.webp",
+    "ex_kneeling_lat_pulldown_1.webp"
+  ],
+  "ex_bb_row": [
+    "ex_bb_row_0.webp",
+    "ex_bb_row_1.webp"
+  ],
+  "ex_pendlay_row": [
+    "ex_pendlay_row_0.webp",
+    "ex_pendlay_row_1.webp"
+  ],
+  "ex_yates_row": [
+    "ex_yates_row_0.webp",
+    "ex_yates_row_1.webp"
+  ],
+  "ex_tbar_row": [
+    "ex_tbar_row_0.webp",
+    "ex_tbar_row_1.webp"
+  ],
+  "ex_seal_row": [
+    "ex_seal_row_0.webp",
+    "ex_seal_row_1.webp"
+  ],
+  "ex_rack_pull": [
+    "ex_rack_pull_0.webp",
+    "ex_rack_pull_1.webp"
+  ],
+  "ex_db_row": [
+    "ex_db_row_0.webp",
+    "ex_db_row_1.webp"
+  ],
+  "ex_incline_db_row": [
+    "ex_incline_db_row_0.webp",
+    "ex_incline_db_row_1.webp"
+  ],
+  "ex_chest_supported_row": [
+    "ex_chest_supported_row_0.webp",
+    "ex_chest_supported_row_1.webp"
+  ],
+  "ex_meadows_row": [
+    "ex_meadows_row_0.webp",
+    "ex_meadows_row_1.webp"
+  ],
+  "ex_cable_row": [
+    "ex_cable_row_0.webp",
+    "ex_cable_row_1.webp"
+  ],
+  "ex_single_arm_cable_row": [
+    "ex_single_arm_cable_row_0.webp",
+    "ex_single_arm_cable_row_1.webp"
+  ],
+  "ex_high_cable_row": [
+    "ex_high_cable_row_0.webp",
+    "ex_high_cable_row_1.webp"
+  ],
+  "ex_iso_lateral_row": [
+    "ex_iso_lateral_row_0.webp",
+    "ex_iso_lateral_row_1.webp"
+  ],
+  "ex_smith_row": [
+    "ex_smith_row_0.webp",
+    "ex_smith_row_1.webp"
+  ],
+  "ex_straight_arm_pulldown": [
+    "ex_straight_arm_pulldown_0.webp",
+    "ex_straight_arm_pulldown_1.webp"
+  ],
+  "ex_cable_pullover": [
+    "ex_cable_pullover_0.webp",
+    "ex_cable_pullover_1.webp"
+  ],
+  "ex_db_pullover": [
+    "ex_db_pullover_0.webp",
+    "ex_db_pullover_1.webp"
+  ],
+  "ex_machine_pullover": [
+    "ex_machine_pullover_0.webp",
+    "ex_machine_pullover_1.webp"
+  ],
+  "ex_face_pull": [
+    "ex_face_pull_0.webp",
+    "ex_face_pull_1.webp"
+  ],
+  "ex_shrug": [
+    "ex_shrug_0.webp",
+    "ex_shrug_1.webp"
+  ],
+  "ex_db_shrug": [
+    "ex_db_shrug_0.webp",
+    "ex_db_shrug_1.webp"
+  ],
+  "ex_trap_bar_shrug": [
+    "ex_trap_bar_shrug_0.webp",
+    "ex_trap_bar_shrug_1.webp"
+  ],
+  "ex_smith_shrug": [
+    "ex_smith_shrug_0.webp",
+    "ex_smith_shrug_1.webp"
+  ],
+  "ex_hyperextension": [
+    "ex_hyperextension_0.webp",
+    "ex_hyperextension_1.webp"
+  ],
+  "ex_reverse_hyper": [
+    "ex_reverse_hyper_0.webp",
+    "ex_reverse_hyper_1.webp"
+  ],
+  "ex_ohp": [
+    "ex_ohp_0.webp",
+    "ex_ohp_1.webp"
+  ],
+  "ex_seated_bb_press": [
+    "ex_seated_bb_press_0.webp",
+    "ex_seated_bb_press_1.webp"
+  ],
+  "ex_push_press": [
+    "ex_push_press_0.webp",
+    "ex_push_press_1.webp"
+  ],
+  "ex_behind_neck_press": [
+    "ex_behind_neck_press_0.webp",
+    "ex_behind_neck_press_1.webp"
+  ],
+  "ex_z_press": [
+    "ex_z_press_0.webp",
+    "ex_z_press_1.webp"
+  ],
+  "ex_db_shoulder_press": [
+    "ex_db_shoulder_press_0.webp",
+    "ex_db_shoulder_press_1.webp"
+  ],
+  "ex_seated_db_press": [
+    "ex_seated_db_press_0.webp",
+    "ex_seated_db_press_1.webp"
+  ],
+  "ex_single_arm_db_press": [
+    "ex_single_arm_db_press_0.webp",
+    "ex_single_arm_db_press_1.webp"
+  ],
+  "ex_arnold_press": [
+    "ex_arnold_press_0.webp",
+    "ex_arnold_press_1.webp"
+  ],
+  "ex_smith_ohp": [
+    "ex_smith_ohp_0.webp",
+    "ex_smith_ohp_1.webp"
+  ],
+  "ex_machine_ohp": [
+    "ex_machine_ohp_0.webp",
+    "ex_machine_ohp_1.webp"
+  ],
+  "ex_landmine_press": [
+    "ex_landmine_press_0.webp",
+    "ex_landmine_press_1.webp"
+  ],
+  "ex_lateral_raise": [
+    "ex_lateral_raise_0.webp",
+    "ex_lateral_raise_1.webp"
+  ],
+  "ex_cable_lateral_raise": [
+    "ex_cable_lateral_raise_0.webp",
+    "ex_cable_lateral_raise_1.webp"
+  ],
+  "ex_leaning_lateral": [
+    "ex_leaning_lateral_0.webp",
+    "ex_leaning_lateral_1.webp"
+  ],
+  "ex_landmine_lateral": [
+    "ex_landmine_lateral_0.webp",
+    "ex_landmine_lateral_1.webp"
+  ],
+  "ex_upright_row": [
+    "ex_upright_row_0.webp",
+    "ex_upright_row_1.webp"
+  ],
+  "ex_db_front_raise": [
+    "ex_db_front_raise_0.webp",
+    "ex_db_front_raise_1.webp"
+  ],
+  "ex_cable_front_raise": [
+    "ex_cable_front_raise_0.webp",
+    "ex_cable_front_raise_1.webp"
+  ],
+  "ex_plate_front_raise": [
+    "ex_plate_front_raise_0.webp",
+    "ex_plate_front_raise_1.webp"
+  ],
+  "ex_y_raise": [
+    "ex_y_raise_0.webp",
+    "ex_y_raise_1.webp"
+  ],
+  "ex_rear_delt_fly": [
+    "ex_rear_delt_fly_0.webp",
+    "ex_rear_delt_fly_1.webp"
+  ],
+  "ex_bent_over_lateral": [
+    "ex_bent_over_lateral_0.webp",
+    "ex_bent_over_lateral_1.webp"
+  ],
+  "ex_cable_rear_delt_fly": [
+    "ex_cable_rear_delt_fly_0.webp",
+    "ex_cable_rear_delt_fly_1.webp"
+  ],
+  "ex_face_away_lateral": [
+    "ex_face_away_lateral_0.webp",
+    "ex_face_away_lateral_1.webp"
+  ],
+  "ex_reverse_pec_deck": [
+    "ex_reverse_pec_deck_0.webp",
+    "ex_reverse_pec_deck_1.webp"
+  ],
+  "ex_bb_curl": [
+    "ex_bb_curl_0.webp",
+    "ex_bb_curl_1.webp"
+  ],
+  "ex_ez_bar_curl": [
+    "ex_ez_bar_curl_0.webp",
+    "ex_ez_bar_curl_1.webp"
+  ],
+  "ex_reverse_curl": [
+    "ex_reverse_curl_0.webp",
+    "ex_reverse_curl_1.webp"
+  ],
+  "ex_db_curl": [
+    "ex_db_curl_0.webp",
+    "ex_db_curl_1.webp"
+  ],
+  "ex_seated_db_curl": [
+    "ex_seated_db_curl_0.webp",
+    "ex_seated_db_curl_1.webp"
+  ],
+  "ex_incline_curl": [
+    "ex_incline_curl_0.webp",
+    "ex_incline_curl_1.webp"
+  ],
+  "ex_hammer_curl": [
+    "ex_hammer_curl_0.webp",
+    "ex_hammer_curl_1.webp"
+  ],
+  "ex_cross_body_hammer": [
+    "ex_cross_body_hammer_0.webp",
+    "ex_cross_body_hammer_1.webp"
+  ],
+  "ex_zottman_curl": [
+    "ex_zottman_curl_0.webp",
+    "ex_zottman_curl_1.webp"
+  ],
+  "ex_spider_curl": [
+    "ex_spider_curl_0.webp",
+    "ex_spider_curl_1.webp"
+  ],
+  "ex_concentration_curl": [
+    "ex_concentration_curl_0.webp",
+    "ex_concentration_curl_1.webp"
+  ],
+  "ex_preacher_curl": [
+    "ex_preacher_curl_0.webp",
+    "ex_preacher_curl_1.webp"
+  ],
+  "ex_db_preacher_curl": [
+    "ex_db_preacher_curl_0.webp",
+    "ex_db_preacher_curl_1.webp"
+  ],
+  "ex_machine_preacher_curl": [
+    "ex_machine_preacher_curl_0.webp",
+    "ex_machine_preacher_curl_1.webp"
+  ],
+  "ex_cable_curl": [
+    "ex_cable_curl_0.webp",
+    "ex_cable_curl_1.webp"
+  ],
+  "ex_cable_hammer_curl": [
+    "ex_cable_hammer_curl_0.webp",
+    "ex_cable_hammer_curl_1.webp"
+  ],
+  "ex_high_cable_curl": [
+    "ex_high_cable_curl_0.webp",
+    "ex_high_cable_curl_1.webp"
+  ],
+  "ex_bayesian_curl": [
+    "ex_bayesian_curl_0.webp",
+    "ex_bayesian_curl_1.webp"
+  ],
+  "ex_close_grip_bench": [
+    "ex_close_grip_bench_0.webp",
+    "ex_close_grip_bench_1.webp"
+  ],
+  "ex_smith_close_grip_bench": [
+    "ex_smith_close_grip_bench_0.webp",
+    "ex_smith_close_grip_bench_1.webp"
+  ],
+  "ex_jm_press": [
+    "ex_jm_press_0.webp",
+    "ex_jm_press_1.webp"
+  ],
+  "ex_skull_crusher": [
+    "ex_skull_crusher_0.webp",
+    "ex_skull_crusher_1.webp"
+  ],
+  "ex_overhead_ext": [
+    "ex_overhead_ext_0.webp",
+    "ex_overhead_ext_1.webp"
+  ],
+  "ex_ez_overhead_ext": [
+    "ex_ez_overhead_ext_0.webp",
+    "ex_ez_overhead_ext_1.webp"
+  ],
+  "ex_db_overhead_ext": [
+    "ex_db_overhead_ext_0.webp",
+    "ex_db_overhead_ext_1.webp"
+  ],
+  "ex_cable_overhead_ext": [
+    "ex_cable_overhead_ext_0.webp",
+    "ex_cable_overhead_ext_1.webp"
+  ],
+  "ex_single_arm_overhead": [
+    "ex_single_arm_overhead_0.webp",
+    "ex_single_arm_overhead_1.webp"
+  ],
+  "ex_tricep_pushdown": [
+    "ex_tricep_pushdown_0.webp",
+    "ex_tricep_pushdown_1.webp"
+  ],
+  "ex_rope_pushdown": [
+    "ex_rope_pushdown_0.webp",
+    "ex_rope_pushdown_1.webp"
+  ],
+  "ex_v_bar_pushdown": [
+    "ex_v_bar_pushdown_0.webp",
+    "ex_v_bar_pushdown_1.webp"
+  ],
+  "ex_reverse_grip_pushdown": [
+    "ex_reverse_grip_pushdown_0.webp",
+    "ex_reverse_grip_pushdown_1.webp"
+  ],
+  "ex_single_arm_pushdown": [
+    "ex_single_arm_pushdown_0.webp",
+    "ex_single_arm_pushdown_1.webp"
+  ],
+  "ex_db_kickback": [
+    "ex_db_kickback_0.webp",
+    "ex_db_kickback_1.webp"
+  ],
+  "ex_cable_kickback": [
+    "ex_cable_kickback_0.webp",
+    "ex_cable_kickback_1.webp"
+  ],
+  "ex_tricep_dip": [
+    "ex_tricep_dip_0.webp",
+    "ex_tricep_dip_1.webp"
+  ],
+  "ex_bench_dip": [
+    "ex_bench_dip_0.webp",
+    "ex_bench_dip_1.webp"
+  ],
+  "ex_diamond_pushup": [
+    "ex_diamond_pushup_0.webp",
+    "ex_diamond_pushup_1.webp"
+  ],
+  "ex_squat": [
+    "ex_squat_0.webp",
+    "ex_squat_1.webp"
+  ],
+  "ex_front_squat": [
+    "ex_front_squat_0.webp",
+    "ex_front_squat_1.webp"
+  ],
+  "ex_box_squat": [
+    "ex_box_squat_0.webp",
+    "ex_box_squat_1.webp"
+  ],
+  "ex_safety_bar_squat": [
+    "ex_safety_bar_squat_0.webp",
+    "ex_safety_bar_squat_1.webp"
+  ],
+  "ex_zercher_squat": [
+    "ex_zercher_squat_0.webp",
+    "ex_zercher_squat_1.webp"
+  ],
+  "ex_smith_squat": [
+    "ex_smith_squat_0.webp",
+    "ex_smith_squat_1.webp"
+  ],
+  "ex_hack_squat": [
+    "ex_hack_squat_0.webp",
+    "ex_hack_squat_1.webp"
+  ],
+  "ex_pendulum_squat": [
+    "ex_pendulum_squat_0.webp",
+    "ex_pendulum_squat_1.webp"
+  ],
+  "ex_v_squat": [
+    "ex_v_squat_0.webp",
+    "ex_v_squat_1.webp"
+  ],
+  "ex_belt_squat": [
+    "ex_belt_squat_0.webp",
+    "ex_belt_squat_1.webp"
+  ],
+  "ex_goblet_squat": [
+    "ex_goblet_squat_0.webp",
+    "ex_goblet_squat_1.webp"
+  ],
+  "ex_sissy_squat": [
+    "ex_sissy_squat_0.webp",
+    "ex_sissy_squat_1.webp"
+  ],
+  "ex_cyclist_squat": [
+    "ex_cyclist_squat_0.webp",
+    "ex_cyclist_squat_1.webp"
+  ],
+  "ex_pistol_squat": [
+    "ex_pistol_squat_0.webp",
+    "ex_pistol_squat_1.webp"
+  ],
+  "ex_bulgarian_split": [
+    "ex_bulgarian_split_0.webp",
+    "ex_bulgarian_split_1.webp"
+  ],
+  "ex_split_squat": [
+    "ex_split_squat_0.webp",
+    "ex_split_squat_1.webp"
+  ],
+  "ex_smith_split_squat": [
+    "ex_smith_split_squat_0.webp",
+    "ex_smith_split_squat_1.webp"
+  ],
+  "ex_bb_lunge": [
+    "ex_bb_lunge_0.webp",
+    "ex_bb_lunge_1.webp"
+  ],
+  "ex_db_lunge": [
+    "ex_db_lunge_0.webp",
+    "ex_db_lunge_1.webp"
+  ],
+  "ex_walking_lunge": [
+    "ex_walking_lunge_0.webp",
+    "ex_walking_lunge_1.webp"
+  ],
+  "ex_reverse_lunge": [
+    "ex_reverse_lunge_0.webp",
+    "ex_reverse_lunge_1.webp"
+  ],
+  "ex_curtsy_lunge": [
+    "ex_curtsy_lunge_0.webp",
+    "ex_curtsy_lunge_1.webp"
+  ],
+  "ex_step_up": [
+    "ex_step_up_0.webp",
+    "ex_step_up_1.webp"
+  ],
+  "ex_db_step_up": [
+    "ex_db_step_up_0.webp",
+    "ex_db_step_up_1.webp"
+  ],
+  "ex_leg_press": [
+    "ex_leg_press_0.webp",
+    "ex_leg_press_1.webp"
+  ],
+  "ex_single_leg_press": [
+    "ex_single_leg_press_0.webp",
+    "ex_single_leg_press_1.webp"
+  ],
+  "ex_leg_extension": [
+    "ex_leg_extension_0.webp",
+    "ex_leg_extension_1.webp"
+  ],
+  "ex_single_leg_extension": [
+    "ex_single_leg_extension_0.webp",
+    "ex_single_leg_extension_1.webp"
+  ],
+  "ex_adductor": [
+    "ex_adductor_0.webp",
+    "ex_adductor_1.webp"
+  ],
+  "ex_abductor": [
+    "ex_abductor_0.webp",
+    "ex_abductor_1.webp"
+  ],
+  "ex_rdl": [
+    "ex_rdl_0.webp",
+    "ex_rdl_1.webp"
+  ],
+  "ex_db_rdl": [
+    "ex_db_rdl_0.webp",
+    "ex_db_rdl_1.webp"
+  ],
+  "ex_smith_rdl": [
+    "ex_smith_rdl_0.webp",
+    "ex_smith_rdl_1.webp"
+  ],
+  "ex_cable_rdl": [
+    "ex_cable_rdl_0.webp",
+    "ex_cable_rdl_1.webp"
+  ],
+  "ex_b_stance_rdl": [
+    "ex_b_stance_rdl_0.webp",
+    "ex_b_stance_rdl_1.webp"
+  ],
+  "ex_single_leg_rdl": [
+    "ex_single_leg_rdl_0.webp",
+    "ex_single_leg_rdl_1.webp"
+  ],
+  "ex_stiff_leg_dl": [
+    "ex_stiff_leg_dl_0.webp",
+    "ex_stiff_leg_dl_1.webp"
+  ],
+  "ex_deadlift": [
+    "ex_deadlift_0.webp",
+    "ex_deadlift_1.webp"
+  ],
+  "ex_deficit_dl": [
+    "ex_deficit_dl_0.webp",
+    "ex_deficit_dl_1.webp"
+  ],
+  "ex_block_pull": [
+    "ex_block_pull_0.webp",
+    "ex_block_pull_1.webp"
+  ],
+  "ex_trap_bar_dl": [
+    "ex_trap_bar_dl_0.webp",
+    "ex_trap_bar_dl_1.webp"
+  ],
+  "ex_good_morning": [
+    "ex_good_morning_0.webp",
+    "ex_good_morning_1.webp"
+  ],
+  "ex_db_good_morning": [
+    "ex_db_good_morning_0.webp",
+    "ex_db_good_morning_1.webp"
+  ],
+  "ex_kb_swing": [
+    "ex_kb_swing_0.webp",
+    "ex_kb_swing_1.webp"
+  ],
+  "ex_lying_leg_curl": [
+    "ex_lying_leg_curl_0.webp",
+    "ex_lying_leg_curl_1.webp"
+  ],
+  "ex_seated_leg_curl": [
+    "ex_seated_leg_curl_0.webp",
+    "ex_seated_leg_curl_1.webp"
+  ],
+  "ex_leg_curl": [
+    "ex_leg_curl_0.webp",
+    "ex_leg_curl_1.webp"
+  ],
+  "ex_single_leg_curl": [
+    "ex_single_leg_curl_0.webp",
+    "ex_single_leg_curl_1.webp"
+  ],
+  "ex_nordic_curl": [
+    "ex_nordic_curl_0.webp",
+    "ex_nordic_curl_1.webp"
+  ],
+  "ex_glute_ham_raise": [
+    "ex_glute_ham_raise_0.webp",
+    "ex_glute_ham_raise_1.webp"
+  ],
+  "ex_hip_thrust": [
+    "ex_hip_thrust_0.webp",
+    "ex_hip_thrust_1.webp"
+  ],
+  "ex_db_hip_thrust": [
+    "ex_db_hip_thrust_0.webp",
+    "ex_db_hip_thrust_1.webp"
+  ],
+  "ex_smith_hip_thrust": [
+    "ex_smith_hip_thrust_0.webp",
+    "ex_smith_hip_thrust_1.webp"
+  ],
+  "ex_machine_hip_thrust": [
+    "ex_machine_hip_thrust_0.webp",
+    "ex_machine_hip_thrust_1.webp"
+  ],
+  "ex_b_stance_hip_thrust": [
+    "ex_b_stance_hip_thrust_0.webp",
+    "ex_b_stance_hip_thrust_1.webp"
+  ],
+  "ex_single_leg_hip_thrust": [
+    "ex_single_leg_hip_thrust_0.webp",
+    "ex_single_leg_hip_thrust_1.webp"
+  ],
+  "ex_glute_bridge": [
+    "ex_glute_bridge_0.webp",
+    "ex_glute_bridge_1.webp"
+  ],
+  "ex_db_glute_bridge": [
+    "ex_db_glute_bridge_0.webp",
+    "ex_db_glute_bridge_1.webp"
+  ],
+  "ex_smith_glute_bridge": [
+    "ex_smith_glute_bridge_0.webp",
+    "ex_smith_glute_bridge_1.webp"
+  ],
+  "ex_kas_glute_bridge": [
+    "ex_kas_glute_bridge_0.webp",
+    "ex_kas_glute_bridge_1.webp"
+  ],
+  "ex_single_leg_glute_bridge": [
+    "ex_single_leg_glute_bridge_0.webp",
+    "ex_single_leg_glute_bridge_1.webp"
+  ],
+  "ex_sumo_deadlift": [
+    "ex_sumo_deadlift_0.webp",
+    "ex_sumo_deadlift_1.webp"
+  ],
+  "ex_landmine_rdl": [
+    "ex_landmine_rdl_0.webp",
+    "ex_landmine_rdl_1.webp"
+  ],
+  "ex_cable_pull_through": [
+    "ex_cable_pull_through_0.webp",
+    "ex_cable_pull_through_1.webp"
+  ],
+  "ex_glute_kickback": [
+    "ex_glute_kickback_0.webp",
+    "ex_glute_kickback_1.webp"
+  ],
+  "ex_cable_glute_kickback": [
+    "ex_cable_glute_kickback_0.webp",
+    "ex_cable_glute_kickback_1.webp"
+  ],
+  "ex_machine_glute_kickback": [
+    "ex_machine_glute_kickback_0.webp",
+    "ex_machine_glute_kickback_1.webp"
+  ],
+  "ex_donkey_kick": [
+    "ex_donkey_kick_0.webp",
+    "ex_donkey_kick_1.webp"
+  ],
+  "ex_crunch": [
+    "ex_crunch_0.webp",
+    "ex_crunch_1.webp"
+  ],
+  "ex_weighted_crunch": [
+    "ex_weighted_crunch_0.webp",
+    "ex_weighted_crunch_1.webp"
+  ],
+  "ex_decline_crunch": [
+    "ex_decline_crunch_0.webp",
+    "ex_decline_crunch_1.webp"
+  ],
+  "ex_situp": [
+    "ex_situp_0.webp",
+    "ex_situp_1.webp"
+  ],
+  "ex_weighted_situp": [
+    "ex_weighted_situp_0.webp",
+    "ex_weighted_situp_1.webp"
+  ],
+  "ex_bicycle_crunch": [
+    "ex_bicycle_crunch_0.webp",
+    "ex_bicycle_crunch_1.webp"
+  ],
+  "ex_v_up": [
+    "ex_v_up_0.webp",
+    "ex_v_up_1.webp"
+  ],
+  "ex_cable_crunch": [
+    "ex_cable_crunch_0.webp",
+    "ex_cable_crunch_1.webp"
+  ],
+  "ex_machine_crunch": [
+    "ex_machine_crunch_0.webp",
+    "ex_machine_crunch_1.webp"
+  ],
+  "ex_hanging_leg_raise": [
+    "ex_hanging_leg_raise_0.webp",
+    "ex_hanging_leg_raise_1.webp"
+  ],
+  "ex_hanging_knee_raise": [
+    "ex_hanging_knee_raise_0.webp",
+    "ex_hanging_knee_raise_1.webp"
+  ],
+  "ex_lying_leg_raise": [
+    "ex_lying_leg_raise_0.webp",
+    "ex_lying_leg_raise_1.webp"
+  ],
+  "ex_reverse_crunch": [
+    "ex_reverse_crunch_0.webp",
+    "ex_reverse_crunch_1.webp"
+  ],
+  "ex_plank": [
+    "ex_plank_0.webp",
+    "ex_plank_1.webp"
+  ],
+  "ex_side_plank": [
+    "ex_side_plank_0.webp",
+    "ex_side_plank_1.webp"
+  ],
+  "ex_hollow_body": [
+    "ex_hollow_body_0.webp",
+    "ex_hollow_body_1.webp"
+  ],
+  "ex_dead_bug": [
+    "ex_dead_bug_0.webp",
+    "ex_dead_bug_1.webp"
+  ],
+  "ex_pallof_press": [
+    "ex_pallof_press_0.webp",
+    "ex_pallof_press_1.webp"
+  ],
+  "ex_russian_twist": [
+    "ex_russian_twist_0.webp",
+    "ex_russian_twist_1.webp"
+  ],
+  "ex_cable_woodchop": [
+    "ex_cable_woodchop_0.webp",
+    "ex_cable_woodchop_1.webp"
+  ],
+  "ex_landmine_rotation": [
+    "ex_landmine_rotation_0.webp",
+    "ex_landmine_rotation_1.webp"
+  ],
+  "ex_ab_wheel": [
+    "ex_ab_wheel_0.webp",
+    "ex_ab_wheel_1.webp"
+  ],
+  "ex_standing_calf": [
+    "ex_standing_calf_0.webp",
+    "ex_standing_calf_1.webp"
+  ],
+  "ex_smith_calf": [
+    "ex_smith_calf_0.webp",
+    "ex_smith_calf_1.webp"
+  ],
+  "ex_db_calf_raise": [
+    "ex_db_calf_raise_0.webp",
+    "ex_db_calf_raise_1.webp"
+  ],
+  "ex_bb_calf_raise": [
+    "ex_bb_calf_raise_0.webp",
+    "ex_bb_calf_raise_1.webp"
+  ],
+  "ex_donkey_calf": [
+    "ex_donkey_calf_0.webp",
+    "ex_donkey_calf_1.webp"
+  ],
+  "ex_single_leg_calf": [
+    "ex_single_leg_calf_0.webp",
+    "ex_single_leg_calf_1.webp"
+  ],
+  "ex_single_leg_db_calf": [
+    "ex_single_leg_db_calf_0.webp",
+    "ex_single_leg_db_calf_1.webp"
+  ],
+  "ex_seated_calf": [
+    "ex_seated_calf_0.webp",
+    "ex_seated_calf_1.webp"
+  ],
+  "ex_db_seated_calf": [
+    "ex_db_seated_calf_0.webp",
+    "ex_db_seated_calf_1.webp"
+  ],
+  "ex_bb_seated_calf": [
+    "ex_bb_seated_calf_0.webp",
+    "ex_bb_seated_calf_1.webp"
+  ],
+  "ex_smith_seated_calf": [
+    "ex_smith_seated_calf_0.webp",
+    "ex_smith_seated_calf_1.webp"
+  ],
+  "ex_leg_press_calf": [
+    "ex_leg_press_calf_0.webp",
+    "ex_leg_press_calf_1.webp"
+  ],
+  "ex_calf_press_machine": [
+    "ex_calf_press_machine_0.webp",
+    "ex_calf_press_machine_1.webp"
+  ],
+  "ex_tibialis_raise": [
+    "ex_tibialis_raise_0.webp",
+    "ex_tibialis_raise_1.webp"
+  ],
+  "ex_db_tibialis": [
+    "ex_db_tibialis_0.webp",
+    "ex_db_tibialis_1.webp"
+  ]
+}
